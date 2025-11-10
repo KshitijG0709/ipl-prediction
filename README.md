@@ -226,6 +226,6 @@ Kaggle: Student Grade Prediction Datasets
 #### **Harshit Srivastava**
 - 🎓 B.Tech Computer Science (Data Science & AI)
 - 202210101150132
-#### **Alok jumar sahal**
+#### **Alok Kumar Sahal**
 - 🎓 B.Tech Computer Science (Data Science & AI)
 - 202210101150124
